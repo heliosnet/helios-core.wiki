@@ -1,6 +1,6 @@
 Welcome to the helios-core wiki!
 
-#Compiling on windows:
+## Compiling on windows:
 
 ```bash
 conda install -c msys2 m2w64-toolchain
